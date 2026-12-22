@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crystallize Intent"
+  short_description: "Turn action requests into outcome contracts"
+  default_prompt: "Use $crystallize-intent to clarify the outcome and choose the smallest course that serves it."
